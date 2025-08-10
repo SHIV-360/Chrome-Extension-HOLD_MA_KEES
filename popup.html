@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Hold-Ma-Keys</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      <img src="logo.png" alt="Hold-Ma-Keys Logo" class="logo">
+      <h2>Hold-Ma-Keys</h2>
+    </div>
+    <div class="form-group">
+      <label for="website">Website:</label>
+      <div class="input-group">
+        <input type="text" id="website" placeholder="e.g., example.com">
+        <button id="search">Search</button>
+      </div>
+    </div>
+    <div class="form-group">
+      <label for="email">Email/Username:</label>
+      <input type="text" id="email" value="shivangd262@gmail.com">
+    </div>
+    <div class="form-group">
+      <label for="password">Password:</label>
+      <div class="input-group">
+        <input type="text" id="password" placeholder="Generate or enter password">
+        <button id="generate">Generate</button>
+      </div>
+    </div>
+    <button id="add" class="add-button">Save Password</button>
+    <div id="result" class="result" style="display: none;">
+      <h3>Password Details</h3>
+      <p id="result-text"></p>
+      <button id="copy-result">Copy Password</button>
+    </div>
+  </div>
+  <script src="crypto-js.min.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>
